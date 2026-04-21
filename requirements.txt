@@ -1,0 +1,3 @@
+fastapi
+uvicorn
+# Add any other libraries you used (e.g., pydantic, random)
